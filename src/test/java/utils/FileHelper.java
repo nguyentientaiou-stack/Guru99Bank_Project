@@ -67,4 +67,32 @@ public class FileHelper {
       LOGGER.error("Failed to write key '{}' to JSON file '{}'. Root cause: {}", key, filePath, e.getMessage());
     }
   }
+
+  //Read json test data from Json file
+  public String findTestData(String testDataName, String fromJsonFilePath) {
+    File file = new File(fromJsonFilePath);
+    try {
+      String dataValue = JsonPath.read(file, "$." + testDataName).toString();
+      return dataValue;
+    } catch (Exception e) {
+      LOGGER.error("Failed to find test object '{}' in '{}'. Root cause: {}", testDataName, fromJsonFilePath, e.getMessage());
+    }
+    return null;
+  }
+
+  //Read json object repositories from Json file
+  public String findTestObject(String testObjectName, String fromJsonFilePath)
+  {
+    File file = new File(fromJsonFilePath);
+    try {
+      String locatorValue = JsonPath.read(file, "$." + testObjectName).toString();
+      LOGGER.info(locatorValue);
+      return locatorValue;
+    } catch (Exception e)
+    {
+      LOGGER.error("Failed to find test object '{}' in '{}'. Root cause: {}", testObjectName, fromJsonFilePath, e.getMessage());
+    }
+    return null;
+  }
+
 }

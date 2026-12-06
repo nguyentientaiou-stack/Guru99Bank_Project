@@ -2,19 +2,12 @@ package Guru99;
 
 import com.jayway.jsonpath.JsonPath;
 import common.keywords.WebUI;
-import io.qameta.allure.internal.shadowed.jackson.databind.ObjectMapper;
-import io.qameta.allure.internal.shadowed.jackson.databind.node.ObjectNode;
 import java.io.File;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
 import net.datafaker.Faker;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.BeforeTest;
-import org.testng.annotations.Parameters;
 import org.testng.asserts.SoftAssert;
 import pages.AccessDetails_Page;
 import pages.CustomerRegMsq_Page;
@@ -31,12 +24,11 @@ public class BaseTest {
   private static final Logger LOGGER = LoggerFactory.getLogger(BaseTest.class);
 
   private final static String TEST_DATA_FOLDER = System.getProperty("user.dir") + File.separator + "src" + File.separator + "test" + File.separator + "resources" + File.separator + "test_data";
-  public final static String ALLURE_RESULTS = System.getProperty("user.dir") + File.separator + "target" + File.separator + "allure-results";
 
   private String data;
 
   public void setData(String dataFile) {
-    this.data = TEST_DATA_FOLDER + File.separator + dataFile + ".json";
+   this.data = TEST_DATA_FOLDER + File.separator + dataFile + ".json";
   }
 
   public String getData() {

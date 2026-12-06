@@ -1,0 +1,11 @@
+{
+  "BTN_ADD": "//button[@id='addNewRecordButton']",
+  "LBL_FIRST_NAME": "//input[@id='firstName']",
+  "LBL_LAST_NAME": "//input[@id='lastName']",
+  "LBL_EMAIL": "//input[@id='userEmail']",
+  "LBL_AGE": "//input[@id='age']",
+  "LBL_SALARY": "//input[@id='salary']",
+  "LBL_DEPARTMENT": "//input[@id='department']",
+  "BTN_SUBMIT": "//button[@id='submit']",
+  "EMPLOYEE_ROWS": "//tbody//tr"
+}

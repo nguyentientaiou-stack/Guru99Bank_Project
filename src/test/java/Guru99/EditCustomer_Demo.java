@@ -2,16 +2,12 @@ package Guru99;
 
 import static org.testng.Assert.assertTrue;
 
-import common.keywords.WebUI;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Parameters;
 import org.testng.annotations.Test;
-import pages.EditCustomer_Page;
-import pages.Login_Page;
-import pages.Manager_Page;
 
 public class EditCustomer_Demo extends BaseTest {
 
