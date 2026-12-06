@@ -89,7 +89,7 @@ public class WebUI {
 
   private WebDriver driver;
   private int defaultTimeout = 30; // seconds
-  private boolean stopTestOnError = false;
+  private boolean stopTestOnError = true;
 
   // ===========================================================================================
   // 1. SMALL PRIVATE HELPERS (used by the keywords below)
@@ -152,7 +152,7 @@ public class WebUI {
    */
   private By getBy(String locator) {
     if (StringUtils.isBlank(locator)) {
-      // BasePage.findTestObject() returns null when the key is missing in the JSON file.
+      // BasePage_DemoQA.findTestObject() returns null when the key is missing in the JSON file.
       throw new IllegalArgumentException("Locator is null or empty - check the key exists in the objects repository");
     }
     String prefix = StringUtils.substringBefore(locator, ":"); // text before the first ':'

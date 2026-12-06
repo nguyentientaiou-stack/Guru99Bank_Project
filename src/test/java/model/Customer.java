@@ -2,16 +2,16 @@ package model;
 
 public class Customer {
 
-  private final String customerName;
-  private final String gender;
-  private final String dob;
-  private final String address;
-  private final String city;
-  private final String state;
-  private final String pin;
-  private final String telephone;
-  private final String email;
-  private final String password;
+  private String customerName;
+  private String gender;
+  private String dob;
+  private String address;
+  private String city;
+  private String state;
+  private String pin;
+  private String telephone;
+  private String email;
+  private String password;
 
   public Customer(String customerName, String gender, String dob, String address, String city, String state, String pin, String telephone, String email, String password) {
     this.customerName = customerName;
@@ -66,78 +66,43 @@ public class Customer {
     return password;
   }
 
-  public static final class Builder {
+  public void setCustomerName(String customerName) {
+    this.customerName = customerName;
+  }
 
-    private String customerName;
-    private String gender;
-    private String dob;
-    private String address;
-    private String city;
-    private String state;
-    private String pin;
-    private String telephone;
-    private String email;
-    private String password;
+  public void setGender(String gender) {
+    this.gender = gender;
+  }
 
-    public Builder() {
-    }
+  public void setDob(String dob) {
+    this.dob = dob;
+  }
 
-    public Builder aCustomer() {
-      return new Builder();
-    }
+  public void setAddress(String address) {
+    this.address = address;
+  }
 
-    public Builder withCustomerName(String customerName) {
-      this.customerName = customerName;
-      return this;
-    }
+  public void setCity(String city) {
+    this.city = city;
+  }
 
-    public Builder withGender(String gender) {
-      this.gender = gender;
-      return this;
-    }
+  public void setState(String state) {
+    this.state = state;
+  }
 
-    public Builder withEmail(String email) {
-      this.email = email;
-      return this;
-    }
+  public void setPin(String pin) {
+    this.pin = pin;
+  }
 
-    public Builder withDOB(String dob) {
-      this.dob = dob;
-      return this;
-    }
+  public void setTelephone(String telephone) {
+    this.telephone = telephone;
+  }
 
-    public Builder withAddress(String address) {
-      this.address = address;
-      return this;
-    }
+  public void setEmail(String email) {
+    this.email = email;
+  }
 
-    public Builder withCity(String city) {
-      this.city = city;
-      return this;
-    }
-
-    public Builder withState(String state) {
-      this.state = state;
-      return this;
-    }
-
-    public Builder withPin(String pin) {
-      this.pin = pin;
-      return this;
-    }
-
-    public Builder withTelephone(String telephone) {
-      this.telephone = telephone;
-      return this;
-    }
-
-    public Builder withPassword(String password) {
-      this.password = password;
-      return this;
-    }
-
-    public Customer build() {
-      return new Customer(customerName, gender, dob, address, city, state, pin, telephone, email, password);
-    }
+  public void setPassword(String password) {
+    this.password = password;
   }
 }

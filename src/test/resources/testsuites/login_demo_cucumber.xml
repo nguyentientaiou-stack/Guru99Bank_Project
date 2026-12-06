@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Test-Suite" parallel="tests" thread-count="3">
+  <test name="Cucumber_login_demo" preserve-order="true">
+    <classes>
+      <class name="cucumber.runner.LoginDemo_Cucumber"/>
+    </classes>
+  </test>
+</suite>
